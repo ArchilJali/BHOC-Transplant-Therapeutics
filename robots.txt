@@ -3,4 +3,9 @@ Allow: /cdn-cgi/image/
 Disallow: /cdn-cgi/
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /cdn-cgi/image/
+Disallow: /cdn-cgi/
+Allow: /
+
 Sitemap: https://bhoctransplant.com/sitemap.xml
