@@ -5,14 +5,9 @@
   if (!nav) return;
 
   nav.id = nav.id || 'transplant-navigation';
-  const toggle = document.createElement('button');
-  toggle.type = 'button';
-  toggle.className = 'nav-toggle';
-  toggle.textContent = 'Menu';
-  toggle.setAttribute('aria-controls', nav.id);
-  toggle.setAttribute('aria-expanded', 'false');
-  toggle.setAttribute('aria-label', 'Open navigation');
-  header.insertBefore(toggle, nav);
+  // Use the native control rendered in the document before the first paint.
+  const toggle = header.querySelector('.nav-toggle');
+  if (!toggle) return;
   header.classList.add('has-mobile-navigation');
 
   const mobile = window.matchMedia('(max-width: 950px)');
