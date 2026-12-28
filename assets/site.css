@@ -514,3 +514,6 @@ footer a { font-size:14px; }
   .brand-sub { max-width:180px; }
   .has-mobile-navigation .topnav.is-open { grid-template-columns:1fr; }
 }
+
+/* Native searchable directory; no changes to scientific artwork or content. */
+.site-directory{padding:clamp(24px,5vw,60px) 0 56px;max-width:1100px}.site-directory h1{font-size:clamp(32px,5vw,54px);margin:0 0 24px}.site-directory-search{max-width:720px;margin:0 0 20px}.site-directory-search label{display:block;font-weight:700;margin:0 0 6px}.site-directory-search input{font:inherit;width:100%;min-width:0;padding:12px;border:1px solid #7e8aab;border-radius:6px;background:#fff;color:#232847}.site-directory-search p{margin:8px 0;font-size:14px}.directory-group{margin:28px 0}.directory-group ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;list-style:none;padding:0}.directory-group li{min-width:0;padding:16px;border:1px solid #c7cce0;background:#fffefa;border-radius:8px;overflow-wrap:anywhere}.directory-group li p{margin:6px 0 0;font-size:14px;line-height:1.5}.directory-group a{font-weight:700;color:#232847}.site-map-page [hidden]{display:none!important}.site-map-page .topbar{background:#232847}@media(min-width:951px){.topnav{gap:clamp(8px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.topnav a{min-height:40px}}
