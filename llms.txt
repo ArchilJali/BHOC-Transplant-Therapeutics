@@ -14,3 +14,11 @@ This site provides scientific and educational research information. BHOC develop
 - [Research evidence](https://bhoctransplant.com/evidence.html)
 - [Research topics](https://bhoctransplant.com/topics.html)
 - [Cold Ischemia Foundation kidney transplant education](https://bhoctransplant.com/news/cold-ischemia-foundation-kidney-transplant-education.html)
+
+## Navigation and connected research
+
+- [Search and site map](https://bhoctransplant.com/site-map.html)
+- [BHOC Scientific Evidence Library](https://bhoctherapeutics.com/evidence/library/)
+- [Historical transplant publication catalogue](https://bhoctherapeutics.com/evidence/library/transplant/Transplant-index.html)
+- [Related transplant evidence](https://bhoctherapeutics.com/evidence/library/transplant/related/)
+- [Comparative veterinary oxygen delivery research](https://bhocvet.com/science.html)
